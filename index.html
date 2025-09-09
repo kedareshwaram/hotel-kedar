@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Kedareshwaram</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Hotel <span>Kedareshwaram</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#restaurant">Dining</a>
+      <a href="#booking">Booking</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Luxury Stay Near Kedarnath</h1>
+      <p>19 Rooms • 3 Cottages • Pure Veg Dining • Opposite Pawan Hans Helipad, Phata</p>
+      <a href="#booking" class="cta">Book Now</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p class="lead">Owned by <b>Tiwari Brothers</b>, Hotel Kedareshwaram was built in 2022 to offer a comfortable and luxurious stay near Kedarnath. With 19 premium rooms, 3 cottages, a pure vegetarian restaurant, dining hall, and spacious lobby, we combine tradition with modern comfort.</p>
+  </section>
+
+  <!-- Facilities -->
+  <section>
+    <h2>Our Facilities</h2>
+    <div class="amenities">
+      <div class="amenity"><i class="fas fa-bed"></i><h4>19 Rooms & 3 Cottages</h4><p>Spacious accommodations for every traveler.</p></div>
+      <div class="amenity"><i class="fas fa-utensils"></i><h4>Pure Veg Restaurant</h4><p>Healthy sattvic meals prepared with love.</p></div>
+      <div class="amenity"><i class="fas fa-users"></i><h4>Triple / Quad Sharing</h4><p>Perfect for families and group stays.</p></div>
+      <div class="amenity"><i class="fas fa-helicopter"></i><h4>Opp. Helipad</h4><p>Located opposite Pawan Hans Helipad, Phata.</p></div>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section id="rooms">
+    <h2>Our Rooms & Cottages</h2>
+    <div class="rooms-grid">
+      <div class="room-card" onclick="location.href='double.html'">
+        <img src="assets/double.jpg" alt="Double Occupancy Room">
+        <h3>Double Occupancy</h3>
+        <p>Perfect for couples or two guests.</p>
+      </div>
+      <div class="room-card" onclick="location.href='triple.html'">
+        <img src="assets/triple.jpg" alt="Triple Sharing Room">
+        <h3>Triple Sharing</h3>
+        <p>Ideal for small families or groups.</p>
+      </div>
+      <div class="room-card" onclick="location.href='quad.html'">
+        <img src="assets/quad.jpg" alt="Quad Room">
+        <h3>Quad Occupancy</h3>
+        <p>Spacious choice for large groups.</p>
+      </div>
+      <div class="room-card" onclick="location.href='cottage.html'">
+        <img src="assets/cottage.webp" alt="Cottage">
+        <h3>Cottages</h3>
+        <p>Private and traditional experience.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Restaurant -->
+<section id="restaurant">
+  <h2>Pure Veg Restaurant</h2>
+  <p class="lead">Enjoy sattvic vegetarian meals in our elegant dining area. Dining hall and lobby for your comfort.</p>
+  
+ <div class="rooms-grid">
+  <div class="room-card" onclick="location.href='menu.html'">
+    <img src="assets/restaurant/menu.jpeg" alt="Menu Preview">
+    <h3>Menu Highlights</h3>
+    <p>Click to view menu gallery</p>
+  </div>
+  <div class="room-card" onclick="location.href='healthy.html'">
+    <img src="assets/restaurant/healthy.jpg" alt="Healthy Meals">
+    <h3>Healthy Meals</h3>
+    <p>Nutritious sattvik dishes</p>
+  </div>
+  <div class="room-card" onclick="location.href='dining.html'">
+    <img src="assets/restaurant/dining.jpeg" alt="Dining Area">
+    <h3>Dining Area</h3>
+    <p>Spacious seating</p>
+  </div>
+  <div class="room-card" onclick="location.href='lobby.html'">
+    <img src="assets/restaurant/lobby.jpeg" alt="Lobby">
+    <h3>Lobby</h3>
+    <p>Relax before and after meals</p>
+  </div>
+
+
+  </div>
+<section style="padding-top:120px;">
+  <h2>Sample Videos</h2>
+  <p class="lead">Take a quick tour of our hotel</p>
+
+  <div class="video-row">
+    <div class="video-card">
+      <video controls>
+        <source src="assets/sample1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <div class="video-card">
+      <video controls>
+        <source src="assets/sample2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+
+   <!-- Booking -->
+  <section id="booking" style="padding-top:120px;">
+  <h2>Book Your Stay</h2>
+
+  <form id="bookingForm" class="booking-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="tel" id="phone" placeholder="Your Phone Number" required>
+    <input type="date" id="checkin" required>
+    <input type="date" id="checkout" required>
+    
+    <select id="roomType" required>
+      <option value="">Select Room Type</option>
+      <option value="Double">Double Occupancy</option>
+      <option value="Triple">Triple Sharing</option>
+      <option value="Quad">Quad Occupancy</option>
+      <option value="Cottage">Cottage</option>
+    </select>
+
+    <input type="number" id="guests" placeholder="Number of Guests" required>
+
+    <button type="submit">Send Booking Request</button>
+  </form>
+</section>
+
+
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p>📍 <a href="https://maps.app.goo.gl/hnoejQkMfRDXjQcf8" target="_blank">View on Google Maps</a></p>
+      <p>📞 <a href="https://wa.me/917983176277" target="_blank">+91 7983176277</a></p>
+      <p>✉️ <a href="mailto:tiwarihotelkedareshwaram@gmail.com">tiwarihotelkedareshwaram@gmail.com</a></p>
+      <p>📸 <a href="https://www.instagram.com/hotel_kedareshwaram_tiwaris" target="_blank">@hotel_kedareshwaram_tiwaris</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Hotel Kedareshwaram | Owned by Tiwari Brothers</p>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/917983176277?text=Hello, I want to book a room at Hotel Kedareshwaram" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Booking WhatsApp Script -->
+  <script>
+    document.getElementById("bookingForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      const phone = document.getElementById("phone").value;
+      const checkin = document.getElementById("checkin").value;
+      const checkout = document.getElementById("checkout").value;
+      const roomType = document.getElementById("roomType").value;
+      const guests = document.getElementById("guests").value;
+
+      const message = `Hello, I want to book at Hotel Kedareshwaram:%0A
+      Name: ${name}%0A
+      Phone: ${phone}%0A
+      Check-in: ${checkin}%0A
+      Check-out: ${checkout}%0A
+      Room Type: ${roomType}%0A
+      Guests: ${guests}`;
+      
+      window.open(`https://wa.me/917983176277?text=${message}`, "_blank");
+    });
+  </script>
+
+<script>
+  document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const checkin = document.getElementById("checkin").value;
+    const checkout = document.getElementById("checkout").value;
+    const roomType = document.getElementById("roomType").value;
+    const guests = document.getElementById("guests").value;
+
+    // Format message for WhatsApp
+    const message = `Hello, I want to book a stay at Hotel Kedareshwaram:%0A
+    🏨 Name: ${name}%0A
+    📞 Phone: ${phone}%0A
+    📅 Check-in: ${checkin}%0A
+    📅 Check-out: ${checkout}%0A
+    🛏️ Room Type: ${roomType}%0A
+    👥 Guests: ${guests}`;
+
+    // Your WhatsApp number with country code (no +, no spaces)
+    const whatsappNumber = "917983176277";
+
+    // Redirect to WhatsApp with message
+    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, "_blank");
+  });
+</script>
+
+</body>
+</html>

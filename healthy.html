@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>restaurant Meals - Hotel Kedareshwaram</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Hotel <span>Kedareshwaram</span></div>
+</header>
+
+<section style="padding-top:120px;">
+  <h2>restaurant Meals</h2>
+  <p class="lead">Wholesome sattvik vegetarian food prepared with love.</p>
+  
+ <section style="padding-top:120px;">
+  <h2>restaurant Food</h2>
+  <p class="lead">Fresh & Organic</p>
+  
+  <div class="menu-grid">
+    <div class="menu-card"><img src="assets/restaurant/healthy1.jpg" alt=""></div>
+    <div class="menu-card"><img src="assets/restaurant/healthy2.jpg" alt=""></div>
+    <div class="menu-card"><img src="assets/restaurant/healthy3.jpg" alt=""></div>
+    <div class="menu-card"><img src="assets/restaurant/healthy4.jpg" alt=""></div>
+    <div class="menu-card"><img src="assets/restaurant/healthy5.jpg" alt=""></div>
+    <div class="menu-card"><img src="assets/restaurant/healthy6.jpg" alt=""></div>
+  </div>
+</section>
+
+
+  <p style="text-align:center;margin-top:20px;">
+    <a href="index.html#healthy" class="cta">⬅ Back to Restaurant</a>
+  </p>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span class="close">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<!-- Lightbox Script -->
+<script>
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const closeBtn = document.querySelector('.lightbox .close');
+
+  document.querySelectorAll('.menu-card img').forEach(img => {
+    img.addEventListener('click', () => {
+      lightbox.style.display = 'flex';
+      lightboxImg.src = img.src;
+    });
+  });
+
+  closeBtn.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+  });
+
+  lightbox.addEventListener('click', (e) => {
+    if (e.target !== lightboxImg) {
+      lightbox.style.display = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>

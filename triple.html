@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>triple Occupancy - Hotel Kedareshwaram</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Hotel <span>Kedareshwaram</span></div>
+</header>
+
+<section style="padding-top:120px;">
+  <h2>triple Occupancy Rooms</h2>
+  <p class="lead">Perfect for couples or two guests. Modern amenities with cozy interiors.</p>
+  <div class="rooms-grid">
+    <div class="room-card"><img src="assets/triple1.jpeg" alt=""></div>
+    <div class="room-card"><img src="assets/triple2.jpeg" alt=""></div>
+    <div class="room-card"><img src="assets/triple3.jpeg" alt=""></div>
+    <div class="room-card"><img src="assets/triple4.jpeg" alt=""></div>
+    <div class="room-card"><img src="assets/triple5.jpeg" alt=""></div>
+    <div class="room-card"><img src="assets/triple6.jpeg" alt=""></div>
+
+  </div>
+  <p style="text-align:center;margin-top:20px;"><a href="index.html#rooms" class="cta">⬅ Back to Rooms</a></p>
+</section>
+
+
+<div id="lightbox" class="lightbox">
+  <span class="close">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script>
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const closeBtn = document.querySelector('.lightbox .close');
+
+  document.querySelectorAll('.room-card img').forEach(img => {
+    img.addEventListener('click', () => {
+      lightbox.style.display = 'flex';
+      lightboxImg.src = img.src;
+    });
+  });
+
+  closeBtn.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+  });
+
+  lightbox.addEventListener('click', (e) => {
+    if (e.target !== lightboxImg) {
+      lightbox.style.display = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>
